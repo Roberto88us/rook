@@ -1,0 +1,36 @@
+# Environment & secrets
+.env
+.env.local
+*.key
+*.pem
+
+# Session state (not code)
+sessions/
+logs/
+
+# Workspace (user files, not code)
+workspace/inbox/*
+workspace/outbox/*
+workspace/scratch/*
+!workspace/inbox/.gitkeep
+!workspace/outbox/.gitkeep
+!workspace/scratch/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+
+# Logs
+*.log
